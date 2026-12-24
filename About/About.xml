@@ -4,6 +4,7 @@
   <author>jayobie</author>
   <packageId>jayobie.AutoHarvestAmbrosia</packageId>
   <supportedVersions>
+    <li>1.7</li>
     <li>1.6</li>
   </supportedVersions>
   <description>A lightweight mod that automatically marks Ambrosia sprouts for harvest as soon as they become fully grown.</description>
